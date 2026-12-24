@@ -115,7 +115,11 @@ function App() {
     <div className={AppStyle.root}>
       <header className={AppStyle.header}>
         <div className={AppStyle.title}>
-          <h1>New Vision Ethiopia Ministry</h1>
+          <div className={AppStyle.logoContainer}>
+            <img className={AppStyle.logo} src="/newvisionlogo.png" alt="" />
+          </div>
+          <h1>New Vision</h1>
+          <h1>Ethiopia Ministry</h1>
         </div>
 
         <nav className={AppStyle.headerNav} aria-label="Main navigation">
