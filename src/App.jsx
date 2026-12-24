@@ -147,8 +147,8 @@ function App() {
       <main>
         <section id="home" className={AppStyle.hero}>
           <div className={AppStyle.heroContent}>
-            <p>{isEnglish ? 'Ethiopia shall soon' : 'ኢትዮጵያ እጆችዋን'}</p>
-            <p>{isEnglish ? 'stretch out her hands' : 'ወደ እግዚአብሔር'}</p>
+            <p>{isEnglish ? 'Ethiopia Shall Soon' : 'ኢትዮጵያ እጆችዋን'}</p>
+            <p>{isEnglish ? 'Stretch out Her Hands' : 'ወደ እግዚአብሔር'}</p>
             <p className={AppStyle.heroLastLine}>{isEnglish ? 'to God.' : 'ትዘረጋለች።'}</p>
             <p className={AppStyle.scripture}>{isEnglish ? 'Psalms 68:31' : 'መዝሙር 68:31'}</p>
           </div>
@@ -181,90 +181,22 @@ function App() {
           </p>
         </section>
 
-        <section className={AppStyle.homeIntro}
-          style={{
-            backgroundColor: 'var(--deep-blue)',
-          }}
-        >
-          <h2
-            style={{
-              color: 'var(--white)',
-            }}
-          >{isEnglish ? 'Biblical Peace-building' : 'መጽሐፍ ቅዱሳዊ የሰላም ግንባታ'}</h2>
-          <p
-            style={{
-              color: 'var(--white)',
-            }}>
-            {isEnglish
-              ? 'Biblical Peace-building is the process of promoting peace with God, restoring relationships among people, addressing conflicts through biblical principles, and building peaceful and reconciled communities through the teachings and love of Jesus Christ.'
-              : 'መጽሐፍ ቅዱሳዊ የሰላም ግንባታ ከእግዚአብሔር ጋር ሰላምን ማስፋፋት፣ በሰዎች መካከል ግንኙነቶችን መመለስ፣ ግጭቶችን በመጽሐፍ ቅዱሳዊ መርሆች መፍታት እና በኢየሱስ ክርስቶስ ትምህርትና ፍቅር ሰላማዊ እና የተስተካከሉ ማኅበረሰቦችን የመገንባት ሂደት ነው።'}
-          </p>
-          <h2 style={{ marginTop: '2rem', marginBottom: '1rem', color: 'var(--white)' }}>
-            {isEnglish ? 'Reconciliation' : 'እርቅ'}
-          </h2>
-          <p
-            style={{
-              color: 'var(--white)',
-            }}
-          >
-            {isEnglish
-              ? 'Reconciliation is the process of restoring peaceful relationships between individuals, groups, or communities after conflict, disagreement, or separation.'
-              : 'እርቅ ከግጭት፣ ከአለመግባባት ወይም ከመለያየት በኋላ በግለሰቦች፣ በቡድኖች ወይም በማኅበረሰቦች መካከል ሰላማዊ ግንኙነቶችን የመመለስ ሂደት ነው።'}
-          </p>
-        </section>
-
-        <section id="about" className={AppStyle.aboutIntro}>
-          <h2>{isEnglish ? 'About Us' : 'ስለ እኛ'}</h2>
-          <p>
-            {isEnglish
-              ? 'New Vision Ethiopia Ministry is committed to biblical peace-building, Christlike love, and leadership development in Northern Ethiopia.'
-              : 'ኒው ቪዥን ኢትዮጵያ ሚኒስትሪ በሰሜን ኢትዮጵያ ለመጽሐፍ ቅዱሳዊ የሰላም ግንባታ፣ ክርስቶስን የመሰለ ፍቅር እና የመሪነት እድገት ቁርጠኛ ነው።'}
-          </p>
-
-          <h3 className={AppStyle.subHeading}
-            style={{color: 'var(--deep-blue)'}}
-          >{isEnglish ? 'History' : 'ታሪክ'}</h3>
-          <p>
-            {isEnglish
-              ? "New Vision Ethiopia Ministry was established in 2026 in Bahir Dar, Ethiopia, and officially registered under the Council of Ethiopian Gospel Believers' Churches (CEGBC), Registration No. 05764. The Ministry exists to promote biblical peacebuilding, reconciliation, gospel transformation, peace movements and Christian leadership development in Northern Ethiopia."
-              : 'ኒው ቪዥን ኢትዮጵያ ሚኒስትሪ በ2026 በባሕር ዳር፣ ኢትዮጵያ ተመሠረተ እና በኢትዮጵያ ወንጌላዊ አማኞች አብያተ ክርስቲያናት ምክር ቤት (CEGBC) በምዝገባ ቁጥር 05764 በይፋ ተመዝግቧል። ሚኒስትሪው በሰሜን ኢትዮጵያ መጽሐፍ ቅዱሳዊ የሰላም ግንባታን፣ እርቀ-ሰላምን፣ የወንጌል ለውጥን፣ የሰላም እንቅስቃሴዎችን እና የክርስቲያን መሪነት እድገትን ለማስፋፋት ይገኛል።'}
-          </p>
-          <p>
-            {isEnglish
-              ? 'The Ministry seeks to equip emerging leaders, and faith-based organizations to become agents of peace and transformation. Building on its initial experience of 50 trained church leaders at Bahir Dar, the Ministry is committed to expanding its work across Amhara, Tigray, and Afar Regions through biblical peacebuilding, reconciliation, Gospel transformation, leadership development, and peace movements.'
-              : 'ሚኒስትሪው የሚያድጉ መሪዎችን እና በእምነት ላይ የተመሠረቱ ድርጅቶችን የሰላምና የለውጥ ወኪሎች ለማድረግ ይጥራል። በባሕር ዳር 50 የቤተ ክርስቲያን መሪዎችን በማሠልጠን ባገኘው የመጀመሪያ ልምድ ላይ ተመሥርቶ ሚኒስትሪው በአማራ፣ በትግራይ እና በአፋር ክልሎች በመጽሐፍ ቅዱሳዊ የሰላም ግንባታ፣ በእርቀ-ሰላም፣ በወንጌል ለውጥ፣ በመሪነት እድገት እና በሰላም እንቅስቃሴዎች ሥራውን ለማስፋፋት ቁርጠኛ ነው።'}
-          </p>
-          <p>
-            {isEnglish
-              ? "Guided by Christ's teachings and the vision of transformed, peaceful, reconciled, empowered, and holistically developed communities, New Vision Ethiopia Ministry works toward a future where peace with God leads to peace with everyone and peaceful communities."
-              : 'በክርስቶስ ትምህርቶች እና በተለወጡ፣ በሰላማዊ፣ በተስተካከሉ፣ በተቻኮሉ እና በሁለንተናዊ በተለወጡ ማኅበረሰቦች ራእይ የሚመራው ኒው ቪዥን ኢትዮጵያ ሚኒስትሪ ከእግዚአብሔር ጋር ያለው ሰላም ወደ ሁሉም ሰዎች ሰላም እና ወደ ሰላማዊ ማኅበረሰቦች የሚመራበትን የወደፊት ዕድል ይጥራል።'}
-          </p>
-
-          <h3 className={AppStyle.subHeading}
-            style={{color: 'var(--deep-blue)'}}
-          >{isEnglish ? 'Leadership' : 'መሪነት'}</h3>
-          <p>
-            {isEnglish
-              ? "New Vision Ethiopia Ministry is governed through a structured and accountable leadership system that promotes biblical principles, transparency, integrity, participation, and responsible stewardship. The Ministry's leadership structure consists of a General Assembly, a Board of Directors, Director, and an external auditor. The General Assembly provides the highest level of organizational oversight, while the Board of Directors provides strategic direction, policy guidance, and governance oversight to ensure that the Ministry remains faithful to its vision, mission, and core values."
-              : 'ኒው ቪዥን ኢትዮጵያ ሚኒስትሪ መጽሐፍ ቅዱሳዊ መርሆችን፣ ግልጽነትን፣ ታማኝነትን፣ ተሳትፎን እና ኃላፊነት የተሞላበት አስተዳደርን በሚያበረታታ በተዋቀረ እና ተጠያቂ በሆነ የመሪነት ሥርዓት ይመራል። የሚኒስትሪው የመሪነት አወቃቀር ጠቅላላ ጉባኤን፣ የዳይሬክተሮች ቦርድን፣ ዳይሬክተርን እና የውጭ ኦዲተርን ያካትታል። ጠቅላላ ጉባኤው ከፍተኛውን የድርጅት ቁጥጥር ይሰጣል፣ የዳይሬክተሮች ቦርድ ግን ሚኒስትሪው ለራእዩ፣ ለተልእኮው እና ለእሴቶቹ ታማኝ ሆኖ እንዲቀጥል ስትራቴጂካዊ አቅጣጫ፣ የፖሊሲ መመሪያ እና የአስተዳደር ቁጥጥር ይሰጣል።'}
-          </p>
-          <p>
-            {isEnglish
-              ? 'The Director is responsible for the overall leadership and day-to-day management of the Ministry, including implementing approved strategies, coordinating programs, managing resources, developing partnerships, and representing the organization. The external auditor supports financial accountability and transparency through independent financial review. Through this framework, New Vision Ethiopia Ministry seeks to maintain effective leadership, sound management, institutional integrity, and sustainable development.'
-              : 'ዳይሬክተሩ የሚኒስትሪውን አጠቃላይ መሪነት እና የዕለት ተዕለት አስተዳደር ኃላፊነት ይወጣል፤ ይህም የተፈቀዱ ስትራቴጂዎችን መተግበር፣ ፕሮግራሞችን ማስተባበር፣ ሀብቶችን ማስተዳደር፣ አጋርነቶችን ማዳበር እና ድርጅቱን መወከል ያካትታል። የውጭ ኦዲተሩ በገለልተኛ የፋይናንስ ግምገማ የፋይናንስ ተጠያቂነትንና ግልጽነትን ይደግፋል። በዚህ ማዕቀፍ ኒው ቪዥን ኢትዮጵያ ሚኒስትሪ ውጤታማ መሪነትን፣ ጤናማ አስተዳደርን፣ የተቋም ታማኝነትን እና ዘላቂ ልማትን ለመጠበቅ ይጥራል።'}
-          </p>
-        </section>
-
         <section id="mission" className={AppStyle.mission}>
           <div className={AppStyle.missionHeader}>
             <img className={AppStyle.logo} src="/missionLogo.png" alt="" />
-            <h2 id={AppStyle.missionHeaderTitle}>{isEnglish ? 'Our Mission' : 'ተልእኮአችን'}</h2>
+            <h2 id={AppStyle.missionHeaderTitle}
+            >{isEnglish ? 'Our Mission' : 'ተልእኮአችን'}</h2>
           </div>
-          <p>
-            {isEnglish
-              ? 'Transforming communities through biblical peacebuilding, reconciliation, leadership development, and gospel transformation, and peace movements.'
-              : 'ማኅበረሰቦችን በመጽሐፍ ቅዱሳዊ የሰላም ግንባታ፣ በእርቀ-ሰላም፣ በመሪነት እድገት፣ በወንጌል ለውጥ እና በሰላም እንቅስቃሴዎች መለወጥ።'}
-          </p>
+          <div className={AppStyle.objective}>
+            <img 
+            style={{opacity:"0"}}
+            className={AppStyle.logo} src="/blackCheckMark.png" alt="" />
+            <p>
+              {isEnglish
+                ? 'Transforming communities through biblical peacebuilding, reconciliation, leadership development, and gospel transformation, and peace movements.'
+                : 'ማኅበረሰቦችን በመጽሐፍ ቅዱሳዊ የሰላም ግንባታ፣ በእርቀ-ሰላም፣ በመሪነት እድገት፣ በወንጌል ለውጥ እና በሰላም እንቅስቃሴዎች መለወጥ።'}
+            </p>
+          </div>
         </section>
 
         <section id="vision" className={AppStyle.vision}>
@@ -272,11 +204,16 @@ function App() {
             <img className={AppStyle.logo} src="/visionLogo.png" alt="" />
             <h2 id={AppStyle.visionHeaderTitle}>{isEnglish ? 'Our Vision' : 'ራእያችን'}</h2>
           </div>
-          <p>
-            {isEnglish
-              ? 'To see peaceful, reconciled, empowered, and holistically transformed communities in Northern Ethiopia.'
-              : 'በሰሜን ኢትዮጵያ ሰላማዊ፣ የተስተካከሉ፣ የተቻኮሉ እና ሁለንተናዊ በተለወጡ ማኅበረሰቦችን ማየት።'}
-          </p>
+          <div className={AppStyle.objective}>
+            <img 
+            style={{opacity:"0"}}
+            className={AppStyle.logo} src="/blackCheckMark.png" alt="" />
+            <p>
+              {isEnglish
+                ? 'To see peaceful, reconciled, empowered, and holistically transformed communities in Northern Ethiopia.'
+                : 'በሰሜን ኢትዮጵያ ሰላማዊ፣ የተስተካከሉ፣ የተቻኮሉ እና ሁለንተናዊ በተለወጡ ማኅበረሰቦችን ማየት።'}
+            </p>
+          </div>
         </section>
 
         <section id="objectives" className={AppStyle.objectives}>
@@ -360,6 +297,54 @@ function App() {
           </div>
         </section>
 
+        <section id="about" className={AppStyle.aboutIntro}
+          style={{backgroundColor: 'var(--deep-blue)'}}
+        >
+          <h2
+            style={{color: 'var(--white)'}}
+          >{isEnglish ? 'About Us' : 'ስለ እኛ'}</h2>
+          <p style={{color: 'var(--white)'}}>
+            {isEnglish
+              ? 'New Vision Ethiopia Ministry is committed to biblical peace-building, Christlike love, and leadership development in Northern Ethiopia.'
+              : 'ኒው ቪዥን ኢትዮጵያ ሚኒስትሪ በሰሜን ኢትዮጵያ ለመጽሐፍ ቅዱሳዊ የሰላም ግንባታ፣ ክርስቶስን የመሰለ ፍቅር እና የመሪነት እድገት ቁርጠኛ ነው።'}
+          </p>
+
+          <h3 className={AppStyle.subHeading}
+            style={{color: 'var(--white)'}}
+          >{isEnglish ? 'History' : 'ታሪክ'}</h3>
+          <p style={{color: 'var(--white)'}}>
+            {isEnglish
+              ? "New Vision Ethiopia Ministry was established in 2026 in Bahir Dar, Ethiopia, and officially registered under the Council of Ethiopian Gospel Believers' Churches (CEGBC), Registration No. 05764. The Ministry exists to promote biblical peacebuilding, reconciliation, gospel transformation, peace movements and Christian leadership development in Northern Ethiopia."
+              : 'ኒው ቪዥን ኢትዮጵያ ሚኒስትሪ በ2026 በባሕር ዳር፣ ኢትዮጵያ ተመሠረተ እና በኢትዮጵያ ወንጌላዊ አማኞች አብያተ ክርስቲያናት ምክር ቤት (CEGBC) በምዝገባ ቁጥር 05764 በይፋ ተመዝግቧል። ሚኒስትሪው በሰሜን ኢትዮጵያ መጽሐፍ ቅዱሳዊ የሰላም ግንባታን፣ እርቀ-ሰላምን፣ የወንጌል ለውጥን፣ የሰላም እንቅስቃሴዎችን እና የክርስቲያን መሪነት እድገትን ለማስፋፋት ይገኛል።'}
+          </p>
+          <p style={{color: 'var(--white)'}}>
+            {isEnglish
+              ? 'The Ministry seeks to equip emerging leaders, and faith-based organizations to become agents of peace and transformation. Building on its initial experience of 50 trained church leaders at Bahir Dar, the Ministry is committed to expanding its work across Amhara, Tigray, and Afar Regions through biblical peacebuilding, reconciliation, Gospel transformation, leadership development, and peace movements.'
+              : 'ሚኒስትሪው የሚያድጉ መሪዎችን እና በእምነት ላይ የተመሠረቱ ድርጅቶችን የሰላምና የለውጥ ወኪሎች ለማድረግ ይጥራል። በባሕር ዳር 50 የቤተ ክርስቲያን መሪዎችን በማሠልጠን ባገኘው የመጀመሪያ ልምድ ላይ ተመሥርቶ ሚኒስትሪው በአማራ፣ በትግራይ እና በአፋር ክልሎች በመጽሐፍ ቅዱሳዊ የሰላም ግንባታ፣ በእርቀ-ሰላም፣ በወንጌል ለውጥ፣ በመሪነት እድገት እና በሰላም እንቅስቃሴዎች ሥራውን ለማስፋፋት ቁርጠኛ ነው።'}
+          </p>
+          <p style={{color: 'var(--white)'}}>
+            {isEnglish
+              ? "Guided by Christ's teachings and the vision of transformed, peaceful, reconciled, empowered, and holistically developed communities, New Vision Ethiopia Ministry works toward a future where peace with God leads to peace with everyone and peaceful communities."
+              : 'በክርስቶስ ትምህርቶች እና በተለወጡ፣ በሰላማዊ፣ በተስተካከሉ፣ በተቻኮሉ እና በሁለንተናዊ በተለወጡ ማኅበረሰቦች ራእይ የሚመራው ኒው ቪዥን ኢትዮጵያ ሚኒስትሪ ከእግዚአብሔር ጋር ያለው ሰላም ወደ ሁሉም ሰዎች ሰላም እና ወደ ሰላማዊ ማኅበረሰቦች የሚመራበትን የወደፊት ዕድል ይጥራል።'}
+          </p>
+
+          <h3 className={AppStyle.subHeading}
+            style={{color: 'var(--white)'}}
+          >{isEnglish ? 'Leadership' : 'መሪነት'}</h3>
+          <p style={{color: 'var(--white)'}}>
+            {isEnglish
+              ? "New Vision Ethiopia Ministry is governed through a structured and accountable leadership system that promotes biblical principles, transparency, integrity, participation, and responsible stewardship. The Ministry's leadership structure consists of a General Assembly, a Board of Directors, Director, and an external auditor. The General Assembly provides the highest level of organizational oversight, while the Board of Directors provides strategic direction, policy guidance, and governance oversight to ensure that the Ministry remains faithful to its vision, mission, and core values."
+              : 'ኒው ቪዥን ኢትዮጵያ ሚኒስትሪ መጽሐፍ ቅዱሳዊ መርሆችን፣ ግልጽነትን፣ ታማኝነትን፣ ተሳትፎን እና ኃላፊነት የተሞላበት አስተዳደርን በሚያበረታታ በተዋቀረ እና ተጠያቂ በሆነ የመሪነት ሥርዓት ይመራል። የሚኒስትሪው የመሪነት አወቃቀር ጠቅላላ ጉባኤን፣ የዳይሬክተሮች ቦርድን፣ ዳይሬክተርን እና የውጭ ኦዲተርን ያካትታል። ጠቅላላ ጉባኤው ከፍተኛውን የድርጅት ቁጥጥር ይሰጣል፣ የዳይሬክተሮች ቦርድ ግን ሚኒስትሪው ለራእዩ፣ ለተልእኮው እና ለእሴቶቹ ታማኝ ሆኖ እንዲቀጥል ስትራቴጂካዊ አቅጣጫ፣ የፖሊሲ መመሪያ እና የአስተዳደር ቁጥጥር ይሰጣል።'}
+          </p>
+          <p style={{color: 'var(--white)'}}>
+            {isEnglish
+              ? 'The Director is responsible for the overall leadership and day-to-day management of the Ministry, including implementing approved strategies, coordinating programs, managing resources, developing partnerships, and representing the organization. The external auditor supports financial accountability and transparency through independent financial review. Through this framework, New Vision Ethiopia Ministry seeks to maintain effective leadership, sound management, institutional integrity, and sustainable development.'
+              : 'ዳይሬክተሩ የሚኒስትሪውን አጠቃላይ መሪነት እና የዕለት ተዕለት አስተዳደር ኃላፊነት ይወጣል፤ ይህም የተፈቀዱ ስትራቴጂዎችን መተግበር፣ ፕሮግራሞችን ማስተባበር፣ ሀብቶችን ማስተዳደር፣ አጋርነቶችን ማዳበር እና ድርጅቱን መወከል ያካትታል። የውጭ ኦዲተሩ በገለልተኛ የፋይናንስ ግምገማ የፋይናንስ ተጠያቂነትንና ግልጽነትን ይደግፋል። በዚህ ማዕቀፍ ኒው ቪዥን ኢትዮጵያ ሚኒስትሪ ውጤታማ መሪነትን፣ ጤናማ አስተዳደርን፣ የተቋም ታማኝነትን እና ዘላቂ ልማትን ለመጠበቅ ይጥራል።'}
+          </p>
+        </section>
+
+        
+
         <section id="whatWeDo" className={AppStyle.contentSection}>
           <h2>{isEnglish ? 'What We Do / Our Work' : 'ሥራዎቻችን'}</h2>
           <div className={AppStyle.contentGrid}>
@@ -437,7 +422,7 @@ function App() {
               <div className={AppStyle.left}>
                 <div className={AppStyle.contactInfo}>
                   <FontAwesomeIcon icon={faClock} className={AppStyle.invisibleIcon} />
-                  <p>Abebe Mokyalew — {isEnglish ? 'Director' : 'ዳይሬክተር'}</p>
+                  <p>Abebe Mokyalew ({isEnglish ? 'Director' : 'ዳይሬክተር'})</p>
                 </div>
                 <div className={AppStyle.contactInfo}>
                   <FontAwesomeIcon icon={faPhone} />
