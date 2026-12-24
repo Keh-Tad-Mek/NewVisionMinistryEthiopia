@@ -7,7 +7,7 @@ import {
   faEnvelope,
   faClock,
 } from '@fortawesome/free-solid-svg-icons'
-import { faFacebook, faTelegram } from '@fortawesome/free-brands-svg-icons'
+import { faFacebook, faTelegram, faWhatsapp } from '@fortawesome/free-brands-svg-icons'
 
 function App() {
   const [toggled, setToggled] = useState(false)
@@ -26,6 +26,7 @@ function App() {
     { label: isEnglish ? 'What We Do' : 'ሥራዎቻችን', href: '#whatWeDo' },
     { label: isEnglish ? 'Services' : 'አገልግሎቶች', href: '#services' },
     { label: isEnglish ? 'Resources' : 'መርጃዎች', href: '#resources' },
+    { label: isEnglish ? 'News & Events' : 'ዜና እና ክንውኖች', href: '#newsAndEvents' },
     { label: isEnglish ? 'Get Involved' : 'ይሳተፉ', href: '#getInvolved' },
     { label: isEnglish ? 'Contact' : 'አግኙን', href: '#contacts' },
   ]
@@ -33,96 +34,88 @@ function App() {
   const workItems = [
     {
       id: 'biblicalPeacebuilding',
-      title: isEnglish
-        ? 'Biblical Peace-building and Reconciliation'
-        : 'መጽሐፍ ቅዱሳዊ የሰላም ግንባታ እና እርቀ-ሰላም',
+      image: '/peaceWithAll.png',
+      title: isEnglish ? 'Biblical Peacebuilding' : 'መጽሐፍ ቅዱሳዊ የሰላም ግንባታ',
+    },
+    {
+      id: 'reconciliation',
+      image: '/peacefulCommunication.png',
+      title: isEnglish ? 'Reconciliation' : 'እርቀ-ሰላም',
     },
     {
       id: 'leadershipDevelopment',
-      title: isEnglish ? 'Leadership Development' : 'የመሪነት እድገት',
+      image: '/leadership.png',
+      title: isEnglish ? 'Emerging Leadership Development' : 'የሚያድጉ መሪዎችን ማፍራት',
     },
     {
-      id: 'conflictTransformation',
-      title: isEnglish
-        ? 'Conflict Transformation Training'
-        : 'የግጭት ለውጥ ሥልጠና',
+      id: 'gospelTransformation',
+      image: '/love.png',
+      title: isEnglish ? 'Gospel Transformation' : 'የወንጌል ለውጥ',
     },
     {
-      id: 'communityDialogue',
-      title: isEnglish
-        ? 'Interfaith & Community Dialogue'
-        : 'የሃይማኖት እና የማኅበረሰብ ውይይት',
-    },
-    {
-      id: 'traumaHealing',
-      title: isEnglish
-        ? 'Trauma Healing & Restorative Support'
-        : 'የአሰቃቂ ሁኔታ ፈውስ እና መልሶ ማቋቋም ድጋፍ',
-    },
-    {
-      id: 'peaceEducation',
-      title: isEnglish
-        ? 'Peace Education (churches, schools, communities)'
-        : 'የሰላም ትምህርት (ቤተ ክርስቲያናት፣ ትምህርት ቤቶች፣ ማኅበረሰቦች)',
+      id: 'peaceMovements',
+      image: '/permanentPeace.png',
+      title: isEnglish ? 'Peace Movements' : 'የሰላም እንቅስቃሴዎች',
     },
   ]
 
   const serviceItems = [
-    { id: 'training', title: isEnglish ? 'Training' : 'ሥልጠና' },
-    { id: 'workshops', title: isEnglish ? 'Workshops' : 'ወርክሾፖች' },
-    { id: 'research', title: isEnglish ? 'Research' : 'ምርምር' },
+    { id: 'training', image: '', title: isEnglish ? 'Trainings' : 'ሥልጠናዎች' },
+    { id: 'workshops', image: '', title: isEnglish ? 'Workshops' : 'ወርክሾፖች' },
+    {
+      id: 'researchSeminars',
+      image: '',
+      title: isEnglish ? 'Researches & Seminars' : 'ምርምር እና ሴሚናሮች',
+    },
   ]
 
   const resourceItems = [
     {
-      id: 'bibleStudies',
+      id: 'researchesPublications',
+      image: '',
+      title: isEnglish ? 'Researches & Publications' : 'ምርምር እና ሕትመቶች',
+    },
+    {
+      id: 'booksMagazines',
+      image: '',
       title: isEnglish
-        ? 'Bible Studies on Peace & Shalom'
-        : 'በሰላም እና በሻሎም ላይ የመጽሐፍ ቅዱስ ጥናቶች',
+        ? 'Books, Magazines & Impact Stories'
+        : 'መጻሕፍት፣ መጽሔቶች እና የተጽዕኖ ታሪኮች',
     },
     {
-      id: 'sermons',
-      title: isEnglish ? 'Sermon Series / Teachings' : 'የስብከት ተከታታይ / ትምህርቶች',
+      id: 'goodPractices',
+      image: '',
+      title: isEnglish ? 'Good Practices & Experiences' : 'ጥሩ ልምዶች እና ልምዶች',
     },
+  ]
+
+  const newsItems = [
+    { id: 'news', image: '', title: isEnglish ? 'News' : 'ዜናዎች' },
+    { id: 'events', image: '', title: isEnglish ? 'Events' : 'ክንውኖች' },
+    { id: 'stories', image: '', title: isEnglish ? 'Stories' : 'ታሪኮች' },
     {
-      id: 'publications',
-      title: isEnglish ? 'Research & Publications' : 'ምርምር እና ሕትመቶች',
-    },
-    {
-      id: 'testimonies',
-      title: isEnglish
-        ? 'Stories & Testimonies of Reconciliation'
-        : 'የእርቀ-ሰላም ታሪኮች እና ምስክርነቶች',
+      id: 'ministryNews',
+      image: '',
+      title: isEnglish ? 'Ministry News' : 'የሚኒስትሪው ዜና',
     },
   ]
 
   const involvementItems = [
-    { id: 'prayerSupport', title: isEnglish ? 'Prayer Support' : 'የጸሎት ድጋፍ' },
-    { id: 'volunteer', title: isEnglish ? 'Volunteer / Serve' : 'በፈቃደኝነት አገልግሉ' },
+    { id: 'prayer', image: '', title: isEnglish ? 'Prayer' : 'ጸሎት' },
     {
-      id: 'partner',
-      title: isEnglish
-        ? 'Partner with Us (Churches, NGOs, institutions)'
-        : 'ከእኛ ጋር ይተባበሩ (ቤተ ክርስቲያናት፣ መንግሥታዊ ያልሆኑ ድርጅቶች፣ ተቋማት)',
+      id: 'voluntaryServices',
+      image: '',
+      title: isEnglish ? 'Voluntary Services' : 'በፈቃደኝነት አገልግሎት',
     },
-    {
-      id: 'donate',
-      title: isEnglish ? 'Donate / Support the Mission' : 'ይለግሱ / ተልእኮውን ይደግፉ',
-    },
-    {
-      id: 'requestWorkshop',
-      title: isEnglish
-        ? 'Request a Workshop or Mediation'
-        : 'ወርክሾፕ ወይም ሽምግልና ይጠይቁ',
-    },
+    { id: 'partnership', image: '', title: isEnglish ? 'Partnership' : 'ትብብር' },
+    { id: 'donations', image: '', title: isEnglish ? 'Donations' : 'ልግስናዎች' },
   ]
 
   return (
     <div className={AppStyle.root}>
       <header className={AppStyle.header}>
         <div className={AppStyle.title}>
-          <h1>New Vision</h1>
-          <h1>Ministry Ethiopia</h1>
+          <h1>New Vision Ethiopia Ministry</h1>
         </div>
 
         <nav className={AppStyle.headerNav} aria-label="Main navigation">
@@ -157,40 +150,92 @@ function App() {
           </div>
         </section>
 
-        <section className={AppStyle.homeIntro}>
-          <h2>{isEnglish ? 'Biblical Peace-building' : 'መጽሐፍ ቅዱሳዊ የሰላም ግንባታ'}</h2>
+        <section id="welcome" className={AppStyle.homeIntro}>
+          <h2>{isEnglish ? 'Welcome' : 'እንኳን ደህና መጡ'}</h2>
           <p>
+            {isEnglish
+              ? 'Welcome to New Vision Ethiopia Ministry, a Christ-centered ministry committed to promoting biblical peacebuilding, reconciliation, emerging leadership development, gospel transformation, and sustainable peace movements in Northern Ethiopia.'
+              : 'ወደ ኒው ቪዥን ኢትዮጵያ ሚኒስትሪ እንኳን በደህና መጡ። ይህ በክርስቶስ የተመሠረተ ሚኒስትሪ በሰሜን ኢትዮጵያ መጽሐፍ ቅዱሳዊ የሰላም ግንባታን፣ እርቀ-ሰላምን፣ የሚያድጉ መሪዎችን ማፍራትን፣ የወንጌል ለውጥን እና ዘላቂ የሰላም እንቅስቃሴዎችን ለማስፋፋት ቁርጠኛ ነው።'}
+          </p>
+          <p>
+            {isEnglish
+              ? 'We believe that lasting peace begins with peace with God, grows through peace with everyone, and becomes visible in peaceful, reconciled, empowered, and holistically transformed communities. Through biblical teachings, leadership development, research, community engagement, and practical peacebuilding initiatives, we seek to equip churches and communities to become agents of peace and transformation. Together, let us build a future that will be characterized by love, reconciliation, justice, hope, and peaceful communities.'
+              : 'ዘላቂ ሰላም ከእግዚአብሔር ጋር በሰላም ይጀምራል፣ በሁሉም ሰዎች ጋር በሰላም ያድጋል፣ እና በሰላማዊ፣ በተስተካከሉ፣ በተቻኮሉ እና በሁለንተናዊ በተለወጡ ማኅበረሰቦች ይታያል ብለን እናምናለን። በመጽሐፍ ቅዱስ ትምህርቶች፣ በመሪነት እድገት፣ በምርምር፣ በማኅበረሰብ ተሳትፎ እና በተግባራዊ የሰላም ግንባታ ተነሳሽነቶች አብያተ ክርስቲያናትንና ማኅበረሰቦችን የሰላምና የለውጥ ወኪሎች ለማድረግ እንጥራለን። አብረን በፍቅር፣ በእርቀ-ሰላም፣ በፍትሕ፣ በተስፋ እና በሰላማዊ ማኅበረሰቦች የሚታወቅ የወደፊት ዕድል እንገንባ።'}
+          </p>
+          <p>
+            {isEnglish
+              ? 'Welcome and join us in building peaceful communities in Northern Ethiopia and beyond!'
+              : 'በሰሜን ኢትዮጵያ እና ከዚያም በላይ ሰላማዊ ማኅበረሰቦችን በመገንባት እንኳን ደህና መጡ እና ይተባበሩን!'}
+          </p>
+        </section>
+
+        <section className={AppStyle.homeIntro}
+          style={{
+            backgroundColor: 'var(--deep-blue)',
+          }}
+        >
+          <h2
+            style={{
+              color: 'var(--white)',
+            }}
+          >{isEnglish ? 'Biblical Peace-building' : 'መጽሐፍ ቅዱሳዊ የሰላም ግንባታ'}</h2>
+          <p
+            style={{
+              color: 'var(--white)',
+            }}>
             {isEnglish
               ? 'Biblical Peace-building is the process of promoting peace with God, restoring relationships among people, addressing conflicts through biblical principles, and building peaceful and reconciled communities through the teachings and love of Jesus Christ.'
               : 'መጽሐፍ ቅዱሳዊ የሰላም ግንባታ ከእግዚአብሔር ጋር ሰላምን ማስፋፋት፣ በሰዎች መካከል ግንኙነቶችን መመለስ፣ ግጭቶችን በመጽሐፍ ቅዱሳዊ መርሆች መፍታት እና በኢየሱስ ክርስቶስ ትምህርትና ፍቅር ሰላማዊ እና የተስተካከሉ ማኅበረሰቦችን የመገንባት ሂደት ነው።'}
           </p>
-          <h3>{isEnglish ? 'Reconciliation' : 'እርቅ'}</h3>
-          <p>
+          <h2 style={{ marginTop: '2rem', marginBottom: '1rem', color: 'var(--white)' }}>
+            {isEnglish ? 'Reconciliation' : 'እርቅ'}
+          </h2>
+          <p
+            style={{
+              color: 'var(--white)',
+            }}
+          >
             {isEnglish
               ? 'Reconciliation is the process of restoring peaceful relationships between individuals, groups, or communities after conflict, disagreement, or separation.'
               : 'እርቅ ከግጭት፣ ከአለመግባባት ወይም ከመለያየት በኋላ በግለሰቦች፣ በቡድኖች ወይም በማኅበረሰቦች መካከል ሰላማዊ ግንኙነቶችን የመመለስ ሂደት ነው።'}
           </p>
-          <div className={AppStyle.ctaGroup}>
-            <a className={AppStyle.ctaButton} href="#biblicalPeacebuilding">
-              {isEnglish ? 'Peace with God' : 'ሰላም ከእግዚአብሔር ጋር'}
-            </a>
-            <a className={AppStyle.ctaButton} href="#communityDialogue">
-              {isEnglish ? 'Peace with Others' : 'ሰላም ከሰዎች ጋር'}
-            </a>
-            <a className={AppStyle.ctaButton} href="#leadershipDevelopment">
-              {isEnglish
-                ? 'Peace for Community & Leadership Development'
-                : 'ሰላም ለማኅበረሰብ እና ለመሪነት እድገት'}
-            </a>
-          </div>
         </section>
 
         <section id="about" className={AppStyle.aboutIntro}>
           <h2>{isEnglish ? 'About Us' : 'ስለ እኛ'}</h2>
           <p>
             {isEnglish
-              ? 'New Vision Ministry Ethiopia is committed to biblical peace-building, Christlike love, and leadership development in Northern Ethiopia.'
-              : 'ኒው ቪዥን ሚኒስትሪ ኢትዮጵያ በሰሜን ኢትዮጵያ ለመጽሐፍ ቅዱሳዊ የሰላም ግንባታ፣ ክርስቶስን የመሰለ ፍቅር እና የመሪነት እድገት ቁርጠኛ ነው።'}
+              ? 'New Vision Ethiopia Ministry is committed to biblical peace-building, Christlike love, and leadership development in Northern Ethiopia.'
+              : 'ኒው ቪዥን ኢትዮጵያ ሚኒስትሪ በሰሜን ኢትዮጵያ ለመጽሐፍ ቅዱሳዊ የሰላም ግንባታ፣ ክርስቶስን የመሰለ ፍቅር እና የመሪነት እድገት ቁርጠኛ ነው።'}
+          </p>
+
+          <h3 className={AppStyle.subHeading}>{isEnglish ? 'History' : 'ታሪክ'}</h3>
+          <p>
+            {isEnglish
+              ? "New Vision Ethiopia Ministry was established in 2026 in Bahir Dar, Ethiopia, and officially registered under the Council of Ethiopian Gospel Believers' Churches (CEGBC), Registration No. 05764. The Ministry exists to promote biblical peacebuilding, reconciliation, gospel transformation, peace movements and Christian leadership development in Northern Ethiopia."
+              : 'ኒው ቪዥን ኢትዮጵያ ሚኒስትሪ በ2026 በባሕር ዳር፣ ኢትዮጵያ ተመሠረተ እና በኢትዮጵያ ወንጌላዊ አማኞች አብያተ ክርስቲያናት ምክር ቤት (CEGBC) በምዝገባ ቁጥር 05764 በይፋ ተመዝግቧል። ሚኒስትሪው በሰሜን ኢትዮጵያ መጽሐፍ ቅዱሳዊ የሰላም ግንባታን፣ እርቀ-ሰላምን፣ የወንጌል ለውጥን፣ የሰላም እንቅስቃሴዎችን እና የክርስቲያን መሪነት እድገትን ለማስፋፋት ይገኛል።'}
+          </p>
+          <p>
+            {isEnglish
+              ? 'The Ministry seeks to equip emerging leaders, and faith-based organizations to become agents of peace and transformation. Building on its initial experience of 50 trained church leaders at Bahir Dar, the Ministry is committed to expanding its work across Amhara, Tigray, and Afar Regions through biblical peacebuilding, reconciliation, Gospel transformation, leadership development, and peace movements.'
+              : 'ሚኒስትሪው የሚያድጉ መሪዎችን እና በእምነት ላይ የተመሠረቱ ድርጅቶችን የሰላምና የለውጥ ወኪሎች ለማድረግ ይጥራል። በባሕር ዳር 50 የቤተ ክርስቲያን መሪዎችን በማሠልጠን ባገኘው የመጀመሪያ ልምድ ላይ ተመሥርቶ ሚኒስትሪው በአማራ፣ በትግራይ እና በአፋር ክልሎች በመጽሐፍ ቅዱሳዊ የሰላም ግንባታ፣ በእርቀ-ሰላም፣ በወንጌል ለውጥ፣ በመሪነት እድገት እና በሰላም እንቅስቃሴዎች ሥራውን ለማስፋፋት ቁርጠኛ ነው።'}
+          </p>
+          <p>
+            {isEnglish
+              ? "Guided by Christ's teachings and the vision of transformed, peaceful, reconciled, empowered, and holistically developed communities, New Vision Ethiopia Ministry works toward a future where peace with God leads to peace with everyone and peaceful communities."
+              : 'በክርስቶስ ትምህርቶች እና በተለወጡ፣ በሰላማዊ፣ በተስተካከሉ፣ በተቻኮሉ እና በሁለንተናዊ በተለወጡ ማኅበረሰቦች ራእይ የሚመራው ኒው ቪዥን ኢትዮጵያ ሚኒስትሪ ከእግዚአብሔር ጋር ያለው ሰላም ወደ ሁሉም ሰዎች ሰላም እና ወደ ሰላማዊ ማኅበረሰቦች የሚመራበትን የወደፊት ዕድል ይጥራል።'}
+          </p>
+
+          <h3 className={AppStyle.subHeading}>{isEnglish ? 'Leadership' : 'መሪነት'}</h3>
+          <p>
+            {isEnglish
+              ? "New Vision Ethiopia Ministry is governed through a structured and accountable leadership system that promotes biblical principles, transparency, integrity, participation, and responsible stewardship. The Ministry's leadership structure consists of a General Assembly, a Board of Directors, Director, and an external auditor. The General Assembly provides the highest level of organizational oversight, while the Board of Directors provides strategic direction, policy guidance, and governance oversight to ensure that the Ministry remains faithful to its vision, mission, and core values."
+              : 'ኒው ቪዥን ኢትዮጵያ ሚኒስትሪ መጽሐፍ ቅዱሳዊ መርሆችን፣ ግልጽነትን፣ ታማኝነትን፣ ተሳትፎን እና ኃላፊነት የተሞላበት አስተዳደርን በሚያበረታታ በተዋቀረ እና ተጠያቂ በሆነ የመሪነት ሥርዓት ይመራል። የሚኒስትሪው የመሪነት አወቃቀር ጠቅላላ ጉባኤን፣ የዳይሬክተሮች ቦርድን፣ ዳይሬክተርን እና የውጭ ኦዲተርን ያካትታል። ጠቅላላ ጉባኤው ከፍተኛውን የድርጅት ቁጥጥር ይሰጣል፣ የዳይሬክተሮች ቦርድ ግን ሚኒስትሪው ለራእዩ፣ ለተልእኮው እና ለእሴቶቹ ታማኝ ሆኖ እንዲቀጥል ስትራቴጂካዊ አቅጣጫ፣ የፖሊሲ መመሪያ እና የአስተዳደር ቁጥጥር ይሰጣል።'}
+          </p>
+          <p>
+            {isEnglish
+              ? 'The Director is responsible for the overall leadership and day-to-day management of the Ministry, including implementing approved strategies, coordinating programs, managing resources, developing partnerships, and representing the organization. The external auditor supports financial accountability and transparency through independent financial review. Through this framework, New Vision Ethiopia Ministry seeks to maintain effective leadership, sound management, institutional integrity, and sustainable development.'
+              : 'ዳይሬክተሩ የሚኒስትሪውን አጠቃላይ መሪነት እና የዕለት ተዕለት አስተዳደር ኃላፊነት ይወጣል፤ ይህም የተፈቀዱ ስትራቴጂዎችን መተግበር፣ ፕሮግራሞችን ማስተባበር፣ ሀብቶችን ማስተዳደር፣ አጋርነቶችን ማዳበር እና ድርጅቱን መወከል ያካትታል። የውጭ ኦዲተሩ በገለልተኛ የፋይናንስ ግምገማ የፋይናንስ ተጠያቂነትንና ግልጽነትን ይደግፋል። በዚህ ማዕቀፍ ኒው ቪዥን ኢትዮጵያ ሚኒስትሪ ውጤታማ መሪነትን፣ ጤናማ አስተዳደርን፣ የተቋም ታማኝነትን እና ዘላቂ ልማትን ለመጠበቅ ይጥራል።'}
           </p>
         </section>
 
@@ -201,8 +246,8 @@ function App() {
           </div>
           <p>
             {isEnglish
-              ? 'To transform Northern Ethiopia community through biblical peace building and demonstrating Christlike love by developing leaders.'
-              : 'የሰሜን ኢትዮጵያን ማህበረሰብ በመጽሐፍ ቅዱሳዊ የሰላም ግንባታ እና ክርስቶስን የመሰለ ፍቅርን በማሳየት መሪዎችን በማፍራት መለወጥ።'}
+              ? 'Transforming communities through biblical peacebuilding, reconciliation, leadership development, and gospel transformation, and peace movements.'
+              : 'ማኅበረሰቦችን በመጽሐፍ ቅዱሳዊ የሰላም ግንባታ፣ በእርቀ-ሰላም፣ በመሪነት እድገት፣ በወንጌል ለውጥ እና በሰላም እንቅስቃሴዎች መለወጥ።'}
           </p>
         </section>
 
@@ -213,8 +258,8 @@ function App() {
           </div>
           <p>
             {isEnglish
-              ? 'To see transformed community in Northern Ethiopia through biblical peace building, love, and leadership development.'
-              : 'በሰሜን ኢትዮጵያ የተለወጠ ማህበረሰብን በመጽሐፍ ቅዱሳዊ የሰላም ግንባታ፣ በፍቅር እና በመሪነት እድገት ማየት።'}
+              ? 'To see peaceful, reconciled, empowered, and holistically transformed communities in Northern Ethiopia.'
+              : 'በሰሜን ኢትዮጵያ ሰላማዊ፣ የተስተካከሉ፣ የተቻኮሉ እና ሁለንተናዊ በተለወጡ ማኅበረሰቦችን ማየት።'}
           </p>
         </section>
 
@@ -228,7 +273,7 @@ function App() {
 
           {[
             {
-              en: 'To lead people in Northern Ethiopia to reconciliation with God through Jesus Christ by promoting Gospel outreach, evangelism, and discipleship.',
+              en: 'To lead people in Northern Ethiopia to be reconciled with God through Jesus Christ by promoting Gospel outreach, evangelism, and discipleship.',
               am: 'በሰሜን ኢትዮጵያ ያሉ ሰዎችን ወንጌልን በማስፋፋት፣ በወንጌላዊነት እና በደቀ መዝሙርነት በኢየሱስ ክርስቶስ ከእግዚአብሔር ጋር ወደ እርቀ-ሰላም መምራት።',
             },
             {
@@ -263,19 +308,19 @@ function App() {
               </h3>
               <p className={AppStyle.valueBody}>
                 {isEnglish
-                  ? 'We believe reconciliation with God through Jesus Christ is the foundation of true and lasting peace.'
-                  : 'በኢየሱስ ክርስቶስ ከእግዚአብሔር ጋር የሚደረግ እርቀ-ሰላም የእውነተኛና ዘላቂ ሰላም መሠረት ነው ብለን እናምናለን።'}
+                  ? 'We believe that genuine and lasting peace begins with reconciliation through Jesus Christ.'
+                  : 'እውነተኛና ዘላቂ ሰላም በኢየሱስ ክርስቶስ በኩል በሚደረግ እርቀ-ሰላም ይጀምራል ብለን እናምናለን።'}
               </p>
             </div>
             <div className={AppStyle.value}>
               <img className={AppStyle.valueIcon} src="/peaceWithAll.png" alt="" />
               <h3 className={AppStyle.valueTitle}>
-                {isEnglish ? 'Peace with Others' : 'ሰላም ከሰዎች ጋር'}
+                {isEnglish ? 'Peace with Everyone' : 'ሰላም ከሁሉም ሰዎች ጋር'}
               </h3>
               <p className={AppStyle.valueBody}>
                 {isEnglish
-                  ? 'We promote forgiveness, reconciliation, and peaceful relationships among individuals and communities.'
-                  : 'በግለሰቦች እና በማኅበረሰቦች መካከል ይቅርታን፣ እርቀ-ሰላምን እና ሰላማዊ ግንኙነቶችን እናበረታታለን።'}
+                  ? 'We promote love, forgiveness, mutual respect, reconciliation, and peaceful relationships among all people.'
+                  : 'በሁሉም ሰዎች መካከል ፍቅርን፣ ይቅርታን፣ የጋራ መከባበርን፣ እርቀ-ሰላምን እና ሰላማዊ ግንኙነቶችን እናበረታታለን።'}
               </p>
             </div>
             <div className={AppStyle.value}>
@@ -283,19 +328,17 @@ function App() {
               <h3 className={AppStyle.valueTitle}>{isEnglish ? 'Love' : 'ፍቅር'}</h3>
               <p className={AppStyle.valueBody}>
                 {isEnglish
-                  ? 'We demonstrate the love of Jesus through compassion, humility, service, and respect for others.'
-                  : 'የኢየሱስን ፍቅር በርኅራኄ፣ በትህትና፣ በአገልግሎት እና ሌሎችን በማክበር እናሳያለን።'}
+                  ? 'We demonstrate the unconditional love of Jesus Christ through our relationships and actions.'
+                  : 'የኢየሱስ ክርስቶስን ቅድመ ሁኔታ የሌለውን ፍቅር በግንኙነቶቻችንና በተግባሮቻችን እናሳያለን።'}
               </p>
             </div>
             <div className={AppStyle.value}>
               <img className={AppStyle.valueIcon} src="/leadership.png" alt="" />
-              <h3 className={AppStyle.valueTitle}>
-                {isEnglish ? 'Leadership Development' : 'የመሪነት እድገት'}
-              </h3>
+              <h3 className={AppStyle.valueTitle}>{isEnglish ? 'Service' : 'አገልግሎት'}</h3>
               <p className={AppStyle.valueBody}>
                 {isEnglish
-                  ? 'We equip and mentor emerging leaders to serve faithfully and transform churches and communities.'
-                  : 'በታማኝነት እንዲያገለግሉ እና አብያተ ክርስቲያናትንና ማኅበረሰቦችን እንዲለውጡ የሚያድጉ መሪዎችን እናሠለጥናለን፣ እናማክራለን።'}
+                  ? 'We serve God and humanity with compassion, integrity, and commitment to the common good.'
+                  : 'እግዚአብሔርንና ሰውን በርኅራኄ፣ በታማኝነት እና ለጋራ ጥቅም በመወሰን እናገለግላለን።'}
               </p>
             </div>
           </div>
@@ -306,6 +349,9 @@ function App() {
           <div className={AppStyle.contentGrid}>
             {workItems.map((item) => (
               <article className={AppStyle.contentCard} id={item.id} key={item.id}>
+                {item.image && (
+                  <img className={AppStyle.cardIcon} src={item.image} alt="" />
+                )}
                 <h3>{item.title}</h3>
               </article>
             ))}
@@ -317,6 +363,9 @@ function App() {
           <div className={AppStyle.contentGrid}>
             {serviceItems.map((item) => (
               <article className={AppStyle.contentCard} id={item.id} key={item.id}>
+                {item.image && (
+                  <img className={AppStyle.cardIcon} src={item.image} alt="" />
+                )}
                 <h3>{item.title}</h3>
               </article>
             ))}
@@ -328,6 +377,23 @@ function App() {
           <div className={AppStyle.contentGrid}>
             {resourceItems.map((item) => (
               <article className={AppStyle.contentCard} id={item.id} key={item.id}>
+                {item.image && (
+                  <img className={AppStyle.cardIcon} src={item.image} alt="" />
+                )}
+                <h3>{item.title}</h3>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <section id="newsAndEvents" className={`${AppStyle.contentSection} ${AppStyle.greenSection}`}>
+          <h2>{isEnglish ? 'News & Events' : 'ዜና እና ክንውኖች'}</h2>
+          <div className={AppStyle.contentGrid}>
+            {newsItems.map((item) => (
+              <article className={AppStyle.contentCard} id={item.id} key={item.id}>
+                {item.image && (
+                  <img className={AppStyle.cardIcon} src={item.image} alt="" />
+                )}
                 <h3>{item.title}</h3>
               </article>
             ))}
@@ -339,10 +405,21 @@ function App() {
           <div className={AppStyle.contentGrid}>
             {involvementItems.map((item) => (
               <article className={AppStyle.contentCard} id={item.id} key={item.id}>
+                {item.image && (
+                  <img className={AppStyle.cardIcon} src={item.image} alt="" />
+                )}
                 <h3>{item.title}</h3>
               </article>
             ))}
           </div>
+        </section>
+
+        <section className={AppStyle.sloganSection}>
+          <p className={AppStyle.slogan}>
+            {isEnglish
+              ? 'Peace with God | Peace with everyone | Peaceful communities!'
+              : 'ሰላም ከእግዚአብሔር ጋር | ሰላም ከሁሉም ሰዎች ጋር | ሰላማዊ ማኅበረሰቦች!'}
+          </p>
         </section>
 
         <section id="contacts" className={AppStyle.contactContainer}>
@@ -356,7 +433,7 @@ function App() {
                 </div>
                 <div className={AppStyle.contactInfo}>
                   <FontAwesomeIcon icon={faPhone} />
-                  <p>+251 982 691 992 (Bahir Dar)</p>
+                  <p>+251 996 811 996 (Bahir Dar)</p>
                 </div>
                 <div className={AppStyle.contactInfo}>
                   <FontAwesomeIcon icon={faPhone} />
@@ -370,22 +447,26 @@ function App() {
 
               <div className={AppStyle.right}>
                 <div className={AppStyle.contactInfo}>
-                  <FontAwesomeIcon icon={faTelegram} />
-                  <a href="https://t.me/+nI0zDekvRvE5MjE0" target="_blank" rel="noreferrer">
-                    Telegram
+                  <FontAwesomeIcon icon={faFacebook} />
+                  <a href="https://www.facebook.com/share/1Dj8QFPQJv/" target="_blank" rel="noreferrer">
+                    New Vision Ethiopia Ministry
                   </a>
                 </div>
                 <div className={AppStyle.contactInfo}>
-                  <FontAwesomeIcon icon={faFacebook} />
-                  <a href="https://www.facebook.com/share/1Dj8QFPQJv/" target="_blank" rel="noreferrer">
-                    Facebook
+                  <FontAwesomeIcon icon={faTelegram} />
+                  <a href="https://t.me/+nI0zDekvRvE5MjE0" target="_blank" rel="noreferrer">
+                    New Vision Ethiopia Ministry
                   </a>
+                </div>
+                <div className={AppStyle.contactInfo}>
+                  <FontAwesomeIcon icon={faWhatsapp} />
+                  <p>New Vision Ethiopia Ministry</p>
                 </div>
                 <div className={AppStyle.contactInfo}>
                   <FontAwesomeIcon icon={faLocationDot} />
                   <p>
                     {isEnglish
-                      ? 'Bahir Dar and Addis Ababa, Ethiopia'
+                      ? 'Bahir Dar & Addis Ababa, Ethiopia'
                       : 'ባሕር ዳር እና አዲስ አበባ፣ ኢትዮጵያ'}
                   </p>
                 </div>

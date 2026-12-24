@@ -1,3 +1,12 @@
+:root {
+    --deep-blue: #12355b;
+    --peace-green: #2e7d5b;
+    --warm-gold: #d4a017;
+    --white: #ffffff;
+    --light-bg: #f5f8f6;
+    --text: #111111;
+}
+
 * {
     box-sizing: border-box;
     font-family: 'Poppins', sans-serif;
@@ -10,6 +19,8 @@ html {
 
 body {
     margin: 0;
+    background: var(--white);
+    color: var(--text);
 }
 
 .root {
@@ -26,13 +37,14 @@ body {
     gap: 24px;
     position: relative;
     z-index: 5;
-    background: #fff;
+    background: var(--white);
 }
 
 .title > h1 {
     margin-bottom: 0;
     margin-top: 0;
     white-space: nowrap;
+    color: var(--deep-blue);
 }
 
 .languageToggle {
@@ -40,22 +52,22 @@ body {
 }
 
 .toggleButton {
-    background-color: #ffffff;
-    border: 1px solid #fff;
+    background-color: var(--white);
+    border: 1px solid var(--white);
     border-radius: 9px;
     width: 78px;
     height: 34px;
     transition: background-color 0.1s ease, border-color 0.2s ease;
     cursor: pointer;
-    box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.748);
+    box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.35);
     position: relative;
 }
 
 .thumb {
     height: 100%;
     width: 50%;
-    background-color: #0a51eb;
-    color: white;
+    background-color: var(--deep-blue);
+    color: var(--white);
     border-radius: 9px;
     transition: left 0.2s ease;
     position: absolute;
@@ -70,13 +82,14 @@ body {
 
 .toggled .thumb {
     left: calc(50px - 13px);
+    background-color: var(--peace-green);
 }
 
 .headerNav {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 18px;
+    gap: 44px;
 }
 
 .navItem {
@@ -89,52 +102,24 @@ body {
     gap: 6px;
     padding: 10px 0;
     white-space: nowrap;
+    font-size: 17px;
+    font-weight: 500;
 }
 
 .headerNav a,
 .contactInfo a {
     text-decoration: none;
-    color: black;
+    color: var(--text);
     transition: 0.2s ease;
 }
 
 .headerNav a:hover,
 .contactInfo a:hover {
-    color: #0a51eb;
-}
-
-.navChevron {
-    font-size: 11px;
-}
-
-.dropdown {
-    display: none;
-    position: absolute;
-    top: 100%;
-    left: -14px;
-    min-width: 220px;
-    max-width: 290px;
-    padding: 8px 0;
-    background: #fff;
-    border-radius: 10px;
-    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.16);
-    z-index: 10;
-}
-
-.dropdown a {
-    display: block;
-    padding: 10px 15px;
-    white-space: normal;
-    font-size: 14px;
-}
-
-.navItem:hover .dropdown,
-.navItem:focus-within .dropdown {
-    display: block;
+    color: var(--deep-blue);
 }
 
 .hero {
-    background-image: url('/hero.jpg');
+    background-image: linear-gradient(rgba(18, 53, 91, 0.55), rgba(46, 125, 91, 0.45)), url('/hero.jpg');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -147,7 +132,7 @@ body {
 }
 
 .hero p {
-    color: white;
+    color: var(--white);
     font-size: 4rem;
     margin: 0;
 }
@@ -158,6 +143,8 @@ body {
 
 .scripture {
     font-size: 1.5rem !important;
+    color: var(--warm-gold) !important;
+    font-weight: 600;
 }
 
 .homeIntro,
@@ -172,10 +159,20 @@ body {
     font-size: 30px;
     font-weight: 900;
     margin-top: 0;
+    color: var(--deep-blue);
 }
 
-.homeIntro h3 {
+.homeIntro h3,
+.aboutIntro h3 {
     margin-bottom: 8px;
+}
+
+.subHeading {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--peace-green);
+    margin-top: 32px;
+    margin-bottom: 10px;
 }
 
 .homeIntro p,
@@ -185,33 +182,9 @@ body {
     line-height: 1.8;
 }
 
-.ctaGroup {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 15px;
-    margin-top: 28px;
-}
-
-.ctaButton {
-    display: inline-block;
-    padding: 12px 20px;
-    border-radius: 9px;
-    background: #0645cf;
-    color: #fff;
-    text-decoration: none;
-    transition: 0.2s ease;
-}
-
-.ctaButton:hover {
-    background: #0a51eb;
-    transform: translateY(-2px);
-}
-
 .mission {
-    background-color: #0645cf;
-    color: #fff;
+    background-color: var(--deep-blue);
+    color: var(--white);
     padding: 30px;
     display: flex;
     flex-direction: column;
@@ -240,6 +213,11 @@ body {
     flex-direction: column;
     justify-content: center;
     min-height: 32vh;
+    background-color: var(--light-bg);
+}
+
+.vision h2 {
+    color: var(--deep-blue);
 }
 
 .logo {
@@ -255,8 +233,8 @@ body {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    background-color: #0645cf;
-    color: #fff;
+    background-color: var(--deep-blue);
+    color: var(--white);
 }
 
 .objective {
@@ -273,13 +251,14 @@ body {
     display: flex;
     flex-direction: column;
     align-items: center;
-    margin: 0 0 70px;
+    margin: 30px 0 70px;
     padding: 0 30px;
 }
 
 #coreValuesHeader {
     font-size: 30px;
     font-weight: 900;
+    color: var(--deep-blue);
 }
 
 .upperGridCoreValues {
@@ -299,10 +278,12 @@ body {
     width: 280px;
     min-height: 284px;
     border-radius: 20px;
-    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.25);
+    box-shadow: 0px 0px 10px rgba(18, 53, 91, 0.2);
     transition: 0.2s ease;
     padding: 20px;
     text-align: center;
+    border-top: 4px solid var(--warm-gold);
+    background: var(--white);
 }
 
 .valueBody {
@@ -318,6 +299,7 @@ body {
     font-size: 20px;
     font-weight: 600;
     margin: 10px 0;
+    color: var(--deep-blue);
 }
 
 .valueIcon {
@@ -330,6 +312,7 @@ body {
 .contentSection {
     padding: 55px 6%;
     text-align: center;
+    background: var(--white);
 }
 
 .contentGrid {
@@ -342,17 +325,27 @@ body {
 
 .contentCard {
     display: flex;
+    flex-direction: column;
     align-items: center;
     justify-content: center;
     width: 280px;
-    min-height: 125px;
+    min-height: 175px;
     padding: 24px;
     border-radius: 20px;
     text-align: center;
-    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.18);
-    background: #fff;
+    box-shadow: 0px 0px 10px rgba(18, 53, 91, 0.18);
+    background: var(--white);
     transition: 0.2s ease;
     scroll-margin-top: 20px;
+    border-bottom: 4px solid var(--peace-green);
+}
+
+.cardIcon {
+    width: 56px;
+    height: 56px;
+    object-fit: contain;
+    margin-bottom: 14px;
+    flex-shrink: 0;
 }
 
 .contentCard:hover {
@@ -366,12 +359,46 @@ body {
 }
 
 .blueSection {
-    background-color: #0645cf;
-    color: #fff;
+    background-color: var(--deep-blue);
+    color: var(--white);
+}
+
+.blueSection > h2 {
+    color: var(--white);
 }
 
 .blueSection .contentCard {
-    color: #000;
+    color: var(--text);
+    border-bottom: 4px solid var(--warm-gold);
+}
+
+.greenSection {
+    background-color: var(--peace-green);
+    color: var(--white);
+}
+
+.greenSection > h2 {
+    color: var(--white);
+}
+
+.greenSection .contentCard {
+    color: var(--text);
+    border-bottom: 4px solid var(--warm-gold);
+}
+
+.sloganSection {
+    padding: 40px 20px;
+    text-align: center;
+    background: var(--light-bg);
+}
+
+.slogan {
+    margin: 0 auto;
+    max-width: 900px;
+    font-size: 22px;
+    font-weight: 800;
+    color: var(--peace-green);
+    letter-spacing: 0.3px;
 }
 
 .contactContainer {
@@ -388,7 +415,9 @@ body {
     max-width: 100%;
     padding: 40px;
     border-radius: 20px;
-    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.25);
+    box-shadow: 0px 0px 10px rgba(18, 53, 91, 0.25);
+    border-top: 4px solid var(--warm-gold);
+    background: var(--white);
 }
 
 .contact h2 {
@@ -396,6 +425,7 @@ body {
     margin-bottom: 30px;
     font-size: 30px;
     font-weight: 900;
+    color: var(--deep-blue);
 }
 
 .contactBody {
@@ -423,12 +453,12 @@ body {
 
 .contactInfo a {
     text-decoration: none;
-    color: black;
+    color: var(--text);
     transition: 0.2s ease;
 }
 
 .contactInfo a:hover {
-    color: #0a51eb;
+    color: var(--deep-blue);
 }
 
 .invisibleIcon {
@@ -445,7 +475,7 @@ body {
         width: 100%;
         justify-content: center;
         flex-wrap: wrap;
-        gap: 8px 20px;
+        gap: 8px 24px;
     }
 
     .contactBody {
@@ -468,21 +498,11 @@ body {
         flex-wrap: nowrap;
         overflow-x: auto;
         padding: 5px 0 10px;
-        gap: 18px;
+        gap: 36px;
     }
 
     .navLink {
-        font-size: 14px;
-    }
-
-    .dropdown {
-        position: fixed;
-        top: auto;
-        left: 12px;
-        right: 12px;
-        max-width: none;
-        max-height: 60vh;
-        overflow-y: auto;
+        font-size: 15px;
     }
 
     .hero {
@@ -504,15 +524,6 @@ body {
         padding: 40px 22px;
     }
 
-    .ctaGroup {
-        flex-direction: column;
-    }
-
-    .ctaButton {
-        width: 100%;
-        max-width: 330px;
-    }
-
     .mission,
     .vision,
     .objectives {
@@ -527,6 +538,10 @@ body {
     .aboutIntro h2,
     .contentSection > h2 {
         font-size: 25px;
+    }
+
+    .subHeading {
+        font-size: 19px;
     }
 
     .objective {
@@ -544,6 +559,10 @@ body {
     .value {
         width: 100%;
         max-width: 340px;
+    }
+
+    .slogan {
+        font-size: 18px;
     }
 
     .contactBody {
