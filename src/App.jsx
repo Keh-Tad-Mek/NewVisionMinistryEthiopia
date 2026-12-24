@@ -147,9 +147,9 @@ function App() {
       <main>
         <section id="home" className={AppStyle.hero}>
           <div className={AppStyle.heroContent}>
-            <p>{isEnglish ? 'Ethiopia Shall Soon' : 'ኢትዮጵያ እጆችዋን'}</p>
+            <p>{isEnglish ? '\"Ethiopia Shall Soon' : 'ኢትዮጵያ እጆችዋን'}</p>
             <p>{isEnglish ? 'Stretch out Her Hands' : 'ወደ እግዚአብሔር'}</p>
-            <p className={AppStyle.heroLastLine}>{isEnglish ? 'to God.' : 'ትዘረጋለች።'}</p>
+            <p className={AppStyle.heroLastLine}>{isEnglish ? 'to God.\"' : 'ትዘረጋለች።'}</p>
             <p className={AppStyle.scripture}>{isEnglish ? 'Psalms 68:31' : 'መዝሙር 68:31'}</p>
           </div>
         </section>
