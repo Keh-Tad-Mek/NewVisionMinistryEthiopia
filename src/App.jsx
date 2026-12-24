@@ -169,6 +169,14 @@ function App() {
           </p>
         </section>
 
+        <section className={AppStyle.sloganSection}>
+          <p className={AppStyle.slogan}>
+            {isEnglish
+              ? 'Peace with God | Peace with everyone | Peaceful communities!'
+              : 'ሰላም ከእግዚአብሔር ጋር | ሰላም ከሁሉም ሰዎች ጋር | ሰላማዊ ማኅበረሰቦች!'}
+          </p>
+        </section>
+
         <section className={AppStyle.homeIntro}
           style={{
             backgroundColor: 'var(--deep-blue)',
@@ -209,7 +217,9 @@ function App() {
               : 'ኒው ቪዥን ኢትዮጵያ ሚኒስትሪ በሰሜን ኢትዮጵያ ለመጽሐፍ ቅዱሳዊ የሰላም ግንባታ፣ ክርስቶስን የመሰለ ፍቅር እና የመሪነት እድገት ቁርጠኛ ነው።'}
           </p>
 
-          <h3 className={AppStyle.subHeading}>{isEnglish ? 'History' : 'ታሪክ'}</h3>
+          <h3 className={AppStyle.subHeading}
+            style={{color: 'var(--deep-blue)'}}
+          >{isEnglish ? 'History' : 'ታሪክ'}</h3>
           <p>
             {isEnglish
               ? "New Vision Ethiopia Ministry was established in 2026 in Bahir Dar, Ethiopia, and officially registered under the Council of Ethiopian Gospel Believers' Churches (CEGBC), Registration No. 05764. The Ministry exists to promote biblical peacebuilding, reconciliation, gospel transformation, peace movements and Christian leadership development in Northern Ethiopia."
@@ -226,7 +236,9 @@ function App() {
               : 'በክርስቶስ ትምህርቶች እና በተለወጡ፣ በሰላማዊ፣ በተስተካከሉ፣ በተቻኮሉ እና በሁለንተናዊ በተለወጡ ማኅበረሰቦች ራእይ የሚመራው ኒው ቪዥን ኢትዮጵያ ሚኒስትሪ ከእግዚአብሔር ጋር ያለው ሰላም ወደ ሁሉም ሰዎች ሰላም እና ወደ ሰላማዊ ማኅበረሰቦች የሚመራበትን የወደፊት ዕድል ይጥራል።'}
           </p>
 
-          <h3 className={AppStyle.subHeading}>{isEnglish ? 'Leadership' : 'መሪነት'}</h3>
+          <h3 className={AppStyle.subHeading}
+            style={{color: 'var(--deep-blue)'}}
+          >{isEnglish ? 'Leadership' : 'መሪነት'}</h3>
           <p>
             {isEnglish
               ? "New Vision Ethiopia Ministry is governed through a structured and accountable leadership system that promotes biblical principles, transparency, integrity, participation, and responsible stewardship. The Ministry's leadership structure consists of a General Assembly, a Board of Directors, Director, and an external auditor. The General Assembly provides the highest level of organizational oversight, while the Board of Directors provides strategic direction, policy guidance, and governance oversight to ensure that the Ministry remains faithful to its vision, mission, and core values."
@@ -386,7 +398,7 @@ function App() {
           </div>
         </section>
 
-        <section id="newsAndEvents" className={`${AppStyle.contentSection} ${AppStyle.greenSection}`}>
+        <section id="newsAndEvents" className={`${AppStyle.contentSection} ${AppStyle.blueSection}`}>
           <h2>{isEnglish ? 'News & Events' : 'ዜና እና ክንውኖች'}</h2>
           <div className={AppStyle.contentGrid}>
             {newsItems.map((item) => (
@@ -400,7 +412,7 @@ function App() {
           </div>
         </section>
 
-        <section id="getInvolved" className={`${AppStyle.contentSection} ${AppStyle.blueSection}`}>
+        <section id="getInvolved" className={`${AppStyle.contentSection} ${AppStyle.whiteSection}`}>
           <h2>{isEnglish ? 'Get Involved' : 'ይሳተፉ'}</h2>
           <div className={AppStyle.contentGrid}>
             {involvementItems.map((item) => (
@@ -412,14 +424,6 @@ function App() {
               </article>
             ))}
           </div>
-        </section>
-
-        <section className={AppStyle.sloganSection}>
-          <p className={AppStyle.slogan}>
-            {isEnglish
-              ? 'Peace with God | Peace with everyone | Peaceful communities!'
-              : 'ሰላም ከእግዚአብሔር ጋር | ሰላም ከሁሉም ሰዎች ጋር | ሰላማዊ ማኅበረሰቦች!'}
-          </p>
         </section>
 
         <section id="contacts" className={AppStyle.contactContainer}>

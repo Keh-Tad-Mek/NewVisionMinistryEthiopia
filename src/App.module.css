@@ -82,7 +82,7 @@ body {
 
 .toggled .thumb {
     left: calc(50px - 13px);
-    background-color: var(--peace-green);
+    background-color: var(--deep-blue);
 }
 
 .headerNav {
@@ -337,7 +337,7 @@ body {
     background: var(--white);
     transition: 0.2s ease;
     scroll-margin-top: 20px;
-    border-bottom: 4px solid var(--peace-green);
+    border-top: 4px solid var(--warm-gold);
 }
 
 .cardIcon {
