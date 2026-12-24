@@ -282,7 +282,7 @@ body {
     transition: 0.2s ease;
     padding: 20px;
     text-align: center;
-    border-top: 4px solid var(--warm-gold);
+    border-bottom: 4px solid var(--warm-gold);
     background: var(--white);
 }
 
@@ -337,7 +337,7 @@ body {
     background: var(--white);
     transition: 0.2s ease;
     scroll-margin-top: 20px;
-    border-top: 4px solid var(--warm-gold);
+    border-bottom: 4px solid var(--warm-gold);
 }
 
 .cardIcon {
@@ -397,7 +397,7 @@ body {
     max-width: 900px;
     font-size: 22px;
     font-weight: 800;
-    color: var(--peace-green);
+    color: var(--deep-blue);
     letter-spacing: 0.3px;
 }
 
@@ -416,7 +416,7 @@ body {
     padding: 40px;
     border-radius: 20px;
     box-shadow: 0px 0px 10px rgba(18, 53, 91, 0.25);
-    border-top: 4px solid var(--warm-gold);
+    border-bottom: 4px solid var(--warm-gold);
     background: var(--white);
 }
 
