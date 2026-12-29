@@ -186,7 +186,7 @@ body {
 .homeIntro,
 .aboutIntro {
     padding: 55px 7%;
-    text-align: center;
+    text-align: left;
 }
 
 .homeIntro h2,
@@ -196,10 +196,12 @@ body {
     font-weight: 900;
     margin-top: 0;
     color: var(--deep-blue);
+    text-align: center
 }
 
 .homeIntro h3,
 .aboutIntro h3 {
+    text-align: center;
     margin-bottom: 8px;
 }
 
